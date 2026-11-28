@@ -31,7 +31,7 @@ Here are some ideas to get you started:
     <img src="https://github.com/dotnet/brand/blob/main/logo/dotnet-logo.svg" title=".NET" **alt="dot-net" width="40" height="40">
     <img src="https://github.com/devicons/devicon/blob/master/icons/cloudflare/cloudflare-original.svg" title="Cloudflare" **alt="cloudflare" width="40" height="40">
     <img src="https://github.com/devicons/devicon/blob/master/icons/photoshop/photoshop-original.svg" title="Adobe Photoshop" **alt="photoshop" width="40" height="40">
-    <img src="https://github.com/audacity/audacity/blob/master/images/audacity.svg" title="Audacity" **alt="audacity" width="40" height="40">
+    <img src="https://github.com/audacity/audacity/blob/master/brand/Audacity%203%20Logo.svg" title="Audacity" **alt="audacity" width="40" height="40">
     <img src="https://image-line.com/wp-content/themes/intracto/build/images/fl-header-logo.png" title="FL Studio" **alt="flstudio" width="40" height="40">
 </div>
 
